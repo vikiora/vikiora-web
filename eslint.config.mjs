@@ -7,6 +7,8 @@ export default defineConfig([
   ...nextTs,
   globalIgnores([
     ".next/**",
+    ".cloudflare/**",
+    "dist/**",
     "out/**",
     "build/**",
     "next-env.d.ts",

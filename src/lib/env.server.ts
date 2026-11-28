@@ -26,7 +26,7 @@ export function getEmailConfig(): EmailConfig | null {
 
   const apiKey = env.RESEND_API_KEY;
   const from = env.CONTACT_FROM_EMAIL;
-  const to = env.CONTACT_EMAIL || "hello@vikiora.com";
+  const to = env.CONTACT_EMAIL || "vikiora.ai@gmail.com";
 
   if (!apiKey || !from) return null;
   return { apiKey, to, from };

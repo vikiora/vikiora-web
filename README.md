@@ -99,7 +99,7 @@ npm run check       # typecheck + lint + unit tests + build
 | --- | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | Recommended | Canonical URL. Defaults to `https://vikiora.com`. |
 | `RESEND_API_KEY` | For email | Resend API key. Server-only. |
-| `CONTACT_EMAIL` | Optional | Inbox that receives enquiries. Defaults to `hello@vikiora.com`. |
+| `CONTACT_EMAIL` | Optional | Inbox that receives enquiries. Defaults to `vikiora.ai@gmail.com`. |
 | `CONTACT_FROM_EMAIL` | For email | Verified sender, e.g. `Vikiora Website <website@vikiora.com>`. |
 
 Never commit `.env*` files. They're already in `.gitignore`.
@@ -116,7 +116,7 @@ The form posts to `/api/contact`. That route:
 - escapes all user content before it goes into the email.
 
 **If Resend isn't configured, the API returns `503 EMAIL_NOT_CONFIGURED`.** The form then tells the visitor that the
-message was not sent and shows a direct link to `hello@vikiora.com`. It never claims a message was delivered when it
+message was not sent and shows a direct link to `vikiora.ai@gmail.com`. It never claims a message was delivered when it
 wasn't.
 
 To turn on email delivery:

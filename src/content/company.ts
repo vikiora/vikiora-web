@@ -18,7 +18,7 @@ export const company = {
   statement: "Building a Smarter Digital Future.",
   url: siteUrl,
   displayUrl: "vikiora.com",
-  email: "hello@vikiora.com",
+  email: "vikiora.ai@gmail.com",
   description:
     "Vikiora explores artificial intelligence, software development, digital innovation, and intelligent solutions to help build a smarter digital future.",
   footerDescription:

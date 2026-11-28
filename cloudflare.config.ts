@@ -14,6 +14,8 @@ export default defineConfig({
     },
     env: {
       ASSETS: bindings.assets(),
+      CONTACT_EMAIL: bindings.text("vikiora.ai@gmail.com"),
+      NEXT_PUBLIC_SITE_URL: bindings.text("https://vikiora.com"),
     },
   }),
 });

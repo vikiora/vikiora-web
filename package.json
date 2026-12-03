@@ -12,6 +12,7 @@
     "test": "vitest run",
     "test:e2e": "playwright test",
     "brand:assets": "node scripts/generate-brand-assets.mjs",
+    "db:migrate": "node scripts/apply-schema.mjs",
     "check": "npm run typecheck && npm run lint && npm run test && npm run build",
     "dev:vinext": "vite dev --port 3001",
     "build:vinext": "vite build",
@@ -20,6 +21,8 @@
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.9",
+    "@neondatabase/serverless": "^1.2.2",
+    "@vinext/cloudflare": "latest",
     "clsx": "^2.1.1",
     "geist": "^1.9.2",
     "lucide-react": "^1.80.0",
@@ -28,18 +31,20 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-hook-form": "^7.92.0",
-    "resend": "^6.39.0",
-    "tailwind-merge": "^3.7.1",
-    "zod": "^4.6.7",
     "react-server-dom-webpack": "latest",
-    "@vinext/cloudflare": "latest"
+    "tailwind-merge": "^3.7.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0-rc.0",
     "@playwright/test": "^1.65.1",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^26.6.10",
     "@types/react": "^19.3.2",
     "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "latest",
+    "@vitejs/plugin-rsc": "latest",
+    "cf": "latest",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.4.6",
     "postcss": "^8.5.33",
@@ -47,12 +52,8 @@
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
     "vinext": "^1.4.7",
-    "vitest": "^5.1.2",
     "vite": "8.3.0",
-    "@vitejs/plugin-react": "latest",
-    "@vitejs/plugin-rsc": "latest",
-    "@cloudflare/vite-plugin": "^2.0.0-rc.0",
-    "cf": "latest"
+    "vitest": "^5.1.2"
   },
   "type": "module"
 }

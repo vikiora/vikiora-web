@@ -88,9 +88,9 @@ test("contact form validates and reports honest status", async ({ page }) => {
   await page.getByLabel("Message").fill("This is an automated test message.");
   await page.waitForTimeout(2600);
   await page.getByRole("button", { name: /Send Message/ }).click();
-  // Without RESEND credentials the form must NOT claim success. (Shared test IP may also hit the rate limit.)
-  await expect(page.getByRole("alert").filter({ hasText: /not sent|isn't connected|Too many/ })).toBeVisible();
-  await expect(page.getByText("Message sent")).toHaveCount(0);
+  // Without DATABASE_URL the form must NOT claim success. (Shared test IP may also hit the rate limit.)
+  await expect(page.getByRole("alert").filter({ hasText: /not saved|isn't connected|Too many/ })).toBeVisible();
+  await expect(page.getByText("Message received")).toHaveCount(0);
 });
 
 test("contact API rejects honeypot and bad input", async ({ request }) => {

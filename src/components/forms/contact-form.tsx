@@ -110,7 +110,7 @@ export function ContactForm({ initialCategory }: { initialCategory?: ProjectCate
         | null;
 
       if (res.ok && json?.ok) {
-        setStatus({ state: "success", message: json.message ?? "Thank you — your message has been sent." });
+        setStatus({ state: "success", message: json.message ?? "Thank you — your message has been received." });
         reset();
         startedAt.current = Date.now();
         return;
@@ -146,7 +146,7 @@ export function ContactForm({ initialCategory }: { initialCategory?: ProjectCate
         <span className="flex size-14 items-center justify-center rounded-full border border-cyan/30 bg-cyan/10 text-cyan">
           <CheckCircle2 className="size-7" aria-hidden="true" />
         </span>
-        <h2 className="mt-6 text-h3 font-semibold text-fg">Message sent</h2>
+        <h2 className="mt-6 text-h3 font-semibold text-fg">Message received</h2>
         <p className="mt-3 max-w-md text-fg-2">
           {status.message} We&apos;ll read it personally and reply to the email address you provided.
         </p>

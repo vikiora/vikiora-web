@@ -12,6 +12,7 @@ import {
   Hammer,
   Layers,
   Lightbulb,
+  MailOpen,
   Minimize2,
   Package,
   RefreshCw,
@@ -47,6 +48,7 @@ const icons: Record<IconName, LucideIcon> = {
   minimize: Minimize2,
   gem: Gem,
   target: Target,
+  "mail-open": MailOpen,
 };
 
 export function Icon({ name, ...props }: { name: IconName } & LucideProps) {

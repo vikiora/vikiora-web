@@ -3,11 +3,25 @@ import type { Product, ProductCategory, ProductStatus } from "@/types/content";
 /**
  * Product showcase.
  *
- * IMPORTANT: Nothing here is launched yet. Every entry carries an honest
- * status. When a real product launches, add it here with accurate details —
- * never add prices, ratings, reviews, or download links that do not exist.
+ * Every entry carries an honest status. Live products link directly to their
+ * public URL; upcoming directions remain clearly marked as in development or
+ * exploration.
  */
 export const products: Product[] = [
+  {
+    id: "vikiora-invites",
+    title: "Vikiora Invites",
+    category: "Software Applications",
+    status: "live",
+    summary:
+      "Create and personalize stunning digital invitations in any language for weddings, birthdays, and milestones — and share them instantly via WhatsApp.",
+    description:
+      "Our digital invitation platform built for weddings, birthdays, anniversaries, and milestones. Choose from thoughtfully crafted templates, personalize guest names and details in multiple languages, share via WhatsApp, and track opens and RSVPs in one place.",
+    focus: ["Multilingual templates", "WhatsApp sharing", "Guest RSVP tracking", "Personalized links"],
+    icon: "mail-open",
+    href: "https://invites.vikiora.com",
+    ctaLabel: "Visit Vikiora Invites",
+  },
   {
     id: "ai-powered-tools",
     title: "AI-Powered Tools",
@@ -51,6 +65,7 @@ export const productCategories: { name: ProductCategory; description: string; ic
 ];
 
 export const productStatusLabel: Record<ProductStatus, string> = {
+  live: "Live",
   "in-development": "In Development",
   "coming-soon": "Coming Soon",
   exploring: "Future Exploration",

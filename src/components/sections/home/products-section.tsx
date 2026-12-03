@@ -25,7 +25,7 @@ export function ProductsSection() {
           }
         />
 
-        <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid gap-5 md:grid-cols-2">
           {products.map((product, i) => (
             <Reveal as="li" key={product.id} delay={i * 0.08}>
               <ProductCard product={product} />
@@ -36,8 +36,7 @@ export function ProductsSection() {
         <Reveal delay={0.1}>
           <div className="mt-12 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
             <p className="max-w-xl text-sm text-muted">
-              These are concepts and directions in development. Nothing shown here is available for purchase or
-              download yet.
+              Vikiora Invites is now live, alongside upcoming products and concepts currently in development.
             </p>
             <ButtonLink href="/products" variant="secondary" arrow>
               Explore Our Products

@@ -11,7 +11,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "Products",
   description:
-    "Discover the digital products Vikiora is exploring — AI-powered tools, digital knowledge resources, and intelligent applications in development.",
+    "Discover Vikiora's digital products — including Vikiora Invites, plus AI-powered tools, digital knowledge resources, and intelligent applications in development.",
   path: "/products",
 });
 
@@ -30,9 +30,9 @@ export default function ProductsPage() {
           <p>Vikiora is exploring digital products that combine technology, creativity, and practical value.</p>
         }
       >
-        <p className="inline-flex items-center gap-2 rounded-full border border-cyan/25 bg-cyan/[0.06] px-4 py-2 text-sm text-fg-2">
-          <span className="size-1.5 animate-pulse-soft rounded-full bg-cyan" aria-hidden="true" />
-          All products shown are in development or exploration — none are available yet.
+        <p className="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-400/[0.07] px-4 py-2 text-sm text-fg-2">
+          <span className="size-1.5 animate-pulse-soft rounded-full bg-emerald-300" aria-hidden="true" />
+          Vikiora Invites is live — more products are in development and exploration.
         </p>
       </PageHero>
 
@@ -61,7 +61,7 @@ export default function ProductsPage() {
                     <h3 className="mt-6 text-lg font-semibold text-fg">{c.name}</h3>
                     <p className="mt-2 text-sm leading-relaxed text-fg-2">{c.description}</p>
                     <p className="mt-5 font-mono text-[0.7rem] tracking-[0.14em] text-fg-2 uppercase">
-                      {count > 0 ? `${count} concept${count > 1 ? "s" : ""} in progress` : "Planned"}
+                      {count > 0 ? `${count} product${count > 1 ? "s" : ""}` : "Planned"}
                     </p>
                   </div>
                 </Reveal>
@@ -79,7 +79,7 @@ export default function ProductsPage() {
             eyebrow="Showcase"
             title={
               <>
-                Concepts <span className="text-gradient-accent">in motion.</span>
+                Products <span className="text-gradient-accent">&amp; concepts.</span>
               </>
             }
           />

@@ -27,7 +27,8 @@ export type IconName =
   | "compass"
   | "minimize"
   | "gem"
-  | "target";
+  | "target"
+  | "mail-open";
 
 export interface NavItem {
   label: string;
@@ -51,7 +52,7 @@ export interface Service {
   cta: { label: string; href: string };
 }
 
-export type ProductStatus = "in-development" | "coming-soon" | "exploring";
+export type ProductStatus = "live" | "in-development" | "coming-soon" | "exploring";
 
 export type ProductCategory =
   | "AI Tools"
@@ -68,6 +69,8 @@ export interface Product {
   description: string;
   focus: string[];
   icon: IconName;
+  href?: string;
+  ctaLabel?: string;
 }
 
 export interface Technology {

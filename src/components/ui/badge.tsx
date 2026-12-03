@@ -3,6 +3,7 @@ import { productStatusLabel } from "@/content/products";
 import { cn } from "@/lib/utils";
 
 const styles: Record<ProductStatus, string> = {
+  live: "text-emerald-300 border-emerald-400/35 bg-emerald-400/[0.1]",
   "in-development": "text-cyan border-cyan/30 bg-cyan/[0.07]",
   "coming-soon": "text-indigo-soft border-indigo/35 bg-indigo/[0.09]",
   exploring: "text-[#c4b5fd] border-violet/35 bg-violet/[0.09]",

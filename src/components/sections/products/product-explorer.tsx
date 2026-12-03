@@ -44,7 +44,7 @@ export function ProductExplorer() {
       </div>
 
       <p className="sr-only" aria-live="polite">
-        {visible.length === 0 ? "No products in this category yet." : `Showing ${visible.length} product concepts.`}
+        {visible.length === 0 ? "No products in this category yet." : `Showing ${visible.length} products.`}
       </p>
 
       {visible.length === 0 ? (
